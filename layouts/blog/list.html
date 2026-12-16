@@ -28,7 +28,13 @@
           <a href="{{ .RelPermalink }}" class="blog-card" style="flex-direction:row;max-height:180px">
             <div class="blog-card-image" style="aspect-ratio:4/3;width:220px;flex-shrink:0">
               {{ if .Params.image }}
-              <img src="{{ partial "img-src.html" .Params.image }}" alt="" loading="lazy">
+                {{ $path := .Params.image | strings.TrimPrefix "/" }}
+                {{ with resources.Get $path }}
+                  {{ with .Fill "220x165 Center" }}
+                    <!-- blog card uses 4/3 aspect ratio -->
+                    <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">
+                  {{ end }}
+                {{ end }}
               {{ else }}
               <div class="blog-card-image-placeholder"></div>
               {{ end }}
