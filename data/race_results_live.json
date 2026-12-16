@@ -1,5 +1,65 @@
 [
   {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Lorenzo Van munoz",
+    "place": 53,
+    "category": "Killer B Men/U19 Boys",
+    "finish": "53 of 68"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Yaocheng Tian",
+    "place": 61,
+    "category": "Killer B Men/U19 Boys",
+    "finish": "61 of 68"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Noah Paladino",
+    "place": 62,
+    "category": "Killer B Men/U19 Boys",
+    "finish": "62 of 68"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Yaocheng Tian",
+    "place": 27,
+    "category": "Beginner Men",
+    "finish": "27 of 62"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Lorenzo Van munoz",
+    "place": 30,
+    "category": "Beginner Men",
+    "finish": "30 of 62"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Noah Paladino",
+    "place": 39,
+    "category": "Beginner Men",
+    "finish": "39 of 62"
+  },
+  {
     "date": "Nov 21 2026",
     "date_iso": "2026-11-21",
     "race": "Secret Squirrel CX",
@@ -464,10 +524,30 @@
     "date_iso": "2026-09-25",
     "race": "New Haven Grand Prix",
     "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 8,
+    "category": "Women Pro/1/2/3",
+    "finish": "8 of 10"
+  },
+  {
+    "date": "Sep 25 2026",
+    "date_iso": "2026-09-25",
+    "race": "New Haven Grand Prix",
+    "race_url": "https://results.bikereg.com/team/40588",
     "rider": "Matteo Fulghieri",
     "place": 17,
     "category": "Men Pro/1/2",
     "finish": "17 of 37"
+  },
+  {
+    "date": "Sep 20 2026",
+    "date_iso": "2026-09-20",
+    "race": "Diamond Mountain Classic by New York Bike Lawyers",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 2,
+    "category": "Women Open (Cat 1-5) Free by NY Racing Club",
+    "finish": "2 of 11"
   },
   {
     "date": "Sep 20 2026",
@@ -524,10 +604,30 @@
     "date_iso": "2026-08-22",
     "race": "Tokeneke Road Race",
     "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 8,
+    "category": "Women Pro/1/2/3",
+    "finish": "8 of 16"
+  },
+  {
+    "date": "Aug 22 2026",
+    "date_iso": "2026-08-22",
+    "race": "Tokeneke Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
     "rider": "Martin Hiti",
     "place": 28,
     "category": "Men Cat 4/5",
     "finish": "28 of 35"
+  },
+  {
+    "date": "Aug 8 2026",
+    "date_iso": "2026-08-08",
+    "race": "Concord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 8,
+    "category": "Women P/1/2/3/4",
+    "finish": "8 of 12"
   },
   {
     "date": "Aug 8 2026",
@@ -654,6 +754,16 @@
     "date_iso": "2026-07-19",
     "race": "Yarmouth Clam Festival Bike Race",
     "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 6,
+    "category": "Women's Open",
+    "finish": "6 of 18"
+  },
+  {
+    "date": "Jul 19 2026",
+    "date_iso": "2026-07-19",
+    "race": "Yarmouth Clam Festival Bike Race",
+    "race_url": "https://results.bikereg.com/team/40588",
     "rider": "Matteo Fulghieri",
     "place": 18,
     "category": "Men's Pro 1/2/3",
@@ -688,6 +798,16 @@
     "place": 18,
     "category": "\"Men's Pro 1",
     "finish": "18 of 43"
+  },
+  {
+    "date": "Jul 18 2026",
+    "date_iso": "2026-07-18",
+    "race": "Sunshine Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 4,
+    "category": "Women Cat 1/2/3/4",
+    "finish": "4 of 8"
   },
   {
     "date": "Jul 18 2026",
@@ -738,6 +858,16 @@
     "place": 4,
     "category": "Cat 1/2/3",
     "finish": "4 of 28"
+  },
+  {
+    "date": "Jul 12 2026",
+    "date_iso": "2026-07-12",
+    "race": "Tri-State Cycling Woonie Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 8,
+    "category": "Women P/1/2/3",
+    "finish": "8 of 8"
   },
   {
     "date": "Jul 12 2026",
@@ -874,6 +1004,16 @@
     "date_iso": "2026-05-10",
     "race": "2026 Collegiate Road National Championships p/b Trek",
     "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 62,
+    "category": "Open Senior F",
+    "finish": "62 of 64"
+  },
+  {
+    "date": "May 10 2026",
+    "date_iso": "2026-05-10",
+    "race": "2026 Collegiate Road National Championships p/b Trek",
+    "race_url": "https://results.bikereg.com/team/40588",
     "rider": "Matteo Fulghieri",
     "place": 31,
     "category": "Open Senior M",
@@ -888,6 +1028,16 @@
     "place": 57,
     "category": "Open Senior M",
     "finish": "57 of 152"
+  },
+  {
+    "date": "May 9 2026",
+    "date_iso": "2026-05-09",
+    "race": "2026 Collegiate Road National Championships p/b Trek",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 9,
+    "category": "Open Varsity F",
+    "finish": "9 of 26"
   },
   {
     "date": "May 9 2026",
@@ -938,6 +1088,16 @@
     "place": 8,
     "category": "Club TTT M",
     "finish": "8 of 55"
+  },
+  {
+    "date": "May 2 2026",
+    "date_iso": "2026-05-02",
+    "race": "Buzz the Tower",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 7,
+    "category": "Women Cat 1/2/3/4",
+    "finish": "7 of 10"
   },
   {
     "date": "Apr 26 2026",
@@ -1174,10 +1334,70 @@
     "date_iso": "2026-04-19",
     "race": "2026 Garden State Stage Race Stage 3",
     "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 11,
+    "category": "Women 1/2/3",
+    "finish": "11 of 21"
+  },
+  {
+    "date": "Apr 19 2026",
+    "date_iso": "2026-04-19",
+    "race": "2026 Garden State Stage Race Stage 3",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "William Lu",
+    "place": 19,
+    "category": "Men 1/2/3",
+    "finish": "19 of 31"
+  },
+  {
+    "date": "Apr 19 2026",
+    "date_iso": "2026-04-19",
+    "race": "2026 Garden State Stage Race Stage 3",
+    "race_url": "https://results.bikereg.com/team/40588",
     "rider": "David Galambos",
     "place": 33,
     "category": "Men 4/5",
     "finish": "33 of 35"
+  },
+  {
+    "date": "Apr 18 2026",
+    "date_iso": "2026-04-18",
+    "race": "2026 Garden State Stage Race Stage 2",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 10,
+    "category": "Women 1/2/3",
+    "finish": "10 of 25"
+  },
+  {
+    "date": "Apr 18 2026",
+    "date_iso": "2026-04-18",
+    "race": "2026 Garden State Stage Race Stage 2",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "William Lu",
+    "place": 33,
+    "category": "Men 1/2/3",
+    "finish": "33 of 45"
+  },
+  {
+    "date": "Apr 18 2026",
+    "date_iso": "2026-04-18",
+    "race": "2026 Garden State Stage Race Stage 1",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 17,
+    "category": "Women 1/2/3",
+    "finish": "17 of 25"
+  },
+  {
+    "date": "Apr 18 2026",
+    "date_iso": "2026-04-18",
+    "race": "2026 Garden State Stage Race Stage 1",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "William Lu",
+    "place": 20,
+    "category": "Men 1/2/3",
+    "finish": "20 of 45"
   },
   {
     "date": "Apr 18 2026",
@@ -1208,6 +1428,16 @@
     "place": 44,
     "category": "Elite Women &amp; Master Men",
     "finish": "44 of 48"
+  },
+  {
+    "date": "Apr 11 2026",
+    "date_iso": "2026-04-11",
+    "race": "Trooper David Brinkerhoff Memorial/Army Cycling Classic Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 3,
+    "category": "Women Collegiate Cat P/1/2/3",
+    "finish": "3 of 5"
   },
   {
     "date": "Apr 11 2026",
@@ -1368,6 +1598,16 @@
     "place": 2,
     "category": "Collegiate Women 1/2/3 F",
     "finish": "2 of 3"
+  },
+  {
+    "date": "Mar 15 2026",
+    "date_iso": "2026-03-15",
+    "race": "The Frozen Four 2026 Matt Catania Memorial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emily Mailhot",
+    "place": 28,
+    "category": "Elite Women &amp; Master Men",
+    "finish": "28 of 30"
   },
   {
     "date": "Mar 15 2026",
@@ -13252,6 +13492,46 @@
   {
     "date": "Apr 13 2019",
     "date_iso": "2019-04-13",
+    "race": "Shippensburg Scurry - South Mountain Hill Climb",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Nicolas Amato",
+    "place": 15,
+    "category": "Men Collegiate D",
+    "finish": "15 of 53"
+  },
+  {
+    "date": "Apr 13 2019",
+    "date_iso": "2019-04-13",
+    "race": "Shippensburg Scurry - South Mountain Hill Climb",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Chun-ting Liu",
+    "place": 7,
+    "category": "Men Collegiate C",
+    "finish": "7 of 15"
+  },
+  {
+    "date": "Apr 13 2019",
+    "date_iso": "2019-04-13",
+    "race": "Shippensburg Scurry - South Mountain Hill Climb",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 2,
+    "category": "Men Collegiate A",
+    "finish": "2 of 20"
+  },
+  {
+    "date": "Apr 13 2019",
+    "date_iso": "2019-04-13",
+    "race": "Shippensburg Scurry - South Mountain Hill Climb",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 17,
+    "category": "Men Collegiate A",
+    "finish": "17 of 20"
+  },
+  {
+    "date": "Apr 13 2019",
+    "date_iso": "2019-04-13",
     "race": "Shippensburg Scurry - Cleversburg Cycleburg Circuit Race",
     "race_url": "https://results.bikereg.com/team/40588",
     "rider": "Lisa Gardner",
@@ -13368,6 +13648,996 @@
     "place": 10,
     "category": "Men Collegiate D",
     "finish": "10 of 53"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Catalina Romero",
+    "place": 9,
+    "category": "Women Collegiate D",
+    "finish": "9 of 28"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Carolyn Stein",
+    "place": 12,
+    "category": "Women Collegiate D",
+    "finish": "12 of 28"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Julie Takagi",
+    "place": 13,
+    "category": "Women Collegiate D",
+    "finish": "13 of 28"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Delia Stephens",
+    "place": 21,
+    "category": "Women Collegiate D",
+    "finish": "21 of 28"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Sarah Weiss",
+    "place": 2,
+    "category": "Women Collegiate C",
+    "finish": "2 of 14"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 1,
+    "category": "Women Collegiate A",
+    "finish": "1 of 11"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 5,
+    "category": "Women Collegiate A",
+    "finish": "5 of 11"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jeremy Stroming",
+    "place": 9,
+    "category": "Men Collegiate D",
+    "finish": "9 of 68"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Guillaume Leclerc",
+    "place": 10,
+    "category": "Men Collegiate D",
+    "finish": "10 of 68"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Chun-ting Liu",
+    "place": 11,
+    "category": "Men Collegiate D",
+    "finish": "11 of 68"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jon Gauthier",
+    "place": 29,
+    "category": "Men Collegiate D",
+    "finish": "29 of 68"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 4,
+    "category": "Men Collegiate C",
+    "finish": "4 of 33"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Daniel Grier",
+    "place": 11,
+    "category": "Men Collegiate C",
+    "finish": "11 of 33"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 13,
+    "category": "Men Collegiate C",
+    "finish": "13 of 33"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 1,
+    "category": "Men Collegiate B",
+    "finish": "1 of 15"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 12,
+    "category": "Men Collegiate A",
+    "finish": "12 of 32"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Weybridge Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 24,
+    "category": "Men Collegiate A",
+    "finish": "24 of 32"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Catalina Romero",
+    "place": 5,
+    "category": "Women Collegiate D",
+    "finish": "5 of 27"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Carolyn Stein",
+    "place": 6,
+    "category": "Women Collegiate D",
+    "finish": "6 of 27"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Julie Takagi",
+    "place": 11,
+    "category": "Women Collegiate D",
+    "finish": "11 of 27"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Delia Stephens",
+    "place": 18,
+    "category": "Women Collegiate D",
+    "finish": "18 of 27"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Joanna Millstein",
+    "place": 2,
+    "category": "Women Collegiate A",
+    "finish": "2 of 13"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 3,
+    "category": "Women Collegiate A",
+    "finish": "3 of 13"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 10,
+    "category": "Women Collegiate A",
+    "finish": "10 of 13"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Guillaume Leclerc",
+    "place": 2,
+    "category": "Men Collegiate D",
+    "finish": "2 of 76"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Chun-ting Liu",
+    "place": 5,
+    "category": "Men Collegiate D",
+    "finish": "5 of 76"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jeremy Stroming",
+    "place": 8,
+    "category": "Men Collegiate D",
+    "finish": "8 of 76"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Nicolas Amato",
+    "place": 17,
+    "category": "Men Collegiate D",
+    "finish": "17 of 76"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jon Gauthier",
+    "place": 30,
+    "category": "Men Collegiate D",
+    "finish": "30 of 76"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 2,
+    "category": "Men Collegiate C",
+    "finish": "2 of 33"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Daniel Grier",
+    "place": 9,
+    "category": "Men Collegiate C",
+    "finish": "9 of 33"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 11,
+    "category": "Men Collegiate C",
+    "finish": "11 of 33"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 9,
+    "category": "Men Collegiate B",
+    "finish": "9 of 16"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 17,
+    "category": "Men Collegiate A",
+    "finish": "17 of 28"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Frat Row Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 21,
+    "category": "Men Collegiate A",
+    "finish": "21 of 28"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Carolyn Stein",
+    "place": 4,
+    "category": "Women Collegiate D",
+    "finish": "4 of 22"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Julie Takagi",
+    "place": 6,
+    "category": "Women Collegiate D",
+    "finish": "6 of 22"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Catalina Romero",
+    "place": 9,
+    "category": "Women Collegiate D",
+    "finish": "9 of 22"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Delia Stephens",
+    "place": 13,
+    "category": "Women Collegiate D",
+    "finish": "13 of 22"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Sarah Weiss",
+    "place": 1,
+    "category": "Women Collegiate C",
+    "finish": "1 of 10"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 3,
+    "category": "Women Collegiate A",
+    "finish": "3 of 12"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 4,
+    "category": "Women Collegiate A",
+    "finish": "4 of 12"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Joanna Millstein",
+    "place": 6,
+    "category": "Women Collegiate A",
+    "finish": "6 of 12"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jeremy Stroming",
+    "place": 1,
+    "category": "Men Collegiate D",
+    "finish": "1 of 52"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Guillaume Leclerc",
+    "place": 2,
+    "category": "Men Collegiate D",
+    "finish": "2 of 52"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Chun-ting Liu",
+    "place": 4,
+    "category": "Men Collegiate D",
+    "finish": "4 of 52"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Nicolas Amato",
+    "place": 26,
+    "category": "Men Collegiate D",
+    "finish": "26 of 52"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jon Gauthier",
+    "place": 34,
+    "category": "Men Collegiate D",
+    "finish": "34 of 52"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 3,
+    "category": "Men Collegiate C",
+    "finish": "3 of 27"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 5,
+    "category": "Men Collegiate C",
+    "finish": "5 of 27"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Daniel Grier",
+    "place": 11,
+    "category": "Men Collegiate C",
+    "finish": "11 of 27"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 2,
+    "category": "Men Collegiate B",
+    "finish": "2 of 7"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 4,
+    "category": "Men Collegiate A",
+    "finish": "4 of 21"
+  },
+  {
+    "date": "Apr 6 2019",
+    "date_iso": "2019-04-06",
+    "race": "L'Enfer du Nord Individual Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 11,
+    "category": "Men Collegiate A",
+    "finish": "11 of 21"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Joanna Millstein",
+    "place": 2,
+    "category": "Women B Collegiate",
+    "finish": "2 of 6"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emma Edwards",
+    "place": 2,
+    "category": "Women A Collegiate",
+    "finish": "2 of 12"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 5,
+    "category": "Women A Collegiate",
+    "finish": "5 of 12"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 7,
+    "category": "Women A Collegiate",
+    "finish": "7 of 12"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Guillaume Leclerc",
+    "place": 4,
+    "category": "Men D Collegiate",
+    "finish": "4 of 62"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 3,
+    "category": "Men C Collegiate",
+    "finish": "3 of 28"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 9,
+    "category": "Men C Collegiate",
+    "finish": "9 of 28"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 6,
+    "category": "Men B Collegiate",
+    "finish": "6 of 20"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 19,
+    "category": "Men A Collegiate",
+    "finish": "19 of 28"
+  },
+  {
+    "date": "Mar 31 2019",
+    "date_iso": "2019-03-31",
+    "race": "Bucknell Cycling Classic - Crit",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 22,
+    "category": "Men A Collegiate",
+    "finish": "22 of 28"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Women Collegiate A",
+    "finish": "1 of 4"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Men Collegiate C",
+    "finish": "1 of 5"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 2,
+    "category": "Men Collegiate A",
+    "finish": "2 of 5"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Joanna Millstein",
+    "place": 2,
+    "category": "Women B Collegiate",
+    "finish": "2 of 6"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emma Edwards",
+    "place": 1,
+    "category": "Women A Collegiate",
+    "finish": "1 of 13"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 5,
+    "category": "Women A Collegiate",
+    "finish": "5 of 13"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 6,
+    "category": "Women A Collegiate",
+    "finish": "6 of 13"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Guillaume Leclerc",
+    "place": 8,
+    "category": "Men D Collegiate",
+    "finish": "8 of 81"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 9,
+    "category": "Men C Collegiate",
+    "finish": "9 of 31"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 11,
+    "category": "Men C Collegiate",
+    "finish": "11 of 31"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 17,
+    "category": "Men B Collegiate",
+    "finish": "17 of 20"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 12,
+    "category": "Men A Collegiate",
+    "finish": "12 of 28"
+  },
+  {
+    "date": "Mar 30 2019",
+    "date_iso": "2019-03-30",
+    "race": "Bucknell Cycling Classic - RR",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 23,
+    "category": "Men A Collegiate",
+    "finish": "23 of 28"
+  },
+  {
+    "date": "Mar 17 2019",
+    "date_iso": "2019-03-17",
+    "race": "Philly Phlyer - Temple University Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Joanna Millstein",
+    "place": 1,
+    "category": "Women Collegiate C",
+    "finish": "1 of 8"
+  },
+  {
+    "date": "Mar 17 2019",
+    "date_iso": "2019-03-17",
+    "race": "Philly Phlyer - Temple University Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Sarah Weiss",
+    "place": 2,
+    "category": "Women Collegiate C",
+    "finish": "2 of 8"
+  },
+  {
+    "date": "Mar 17 2019",
+    "date_iso": "2019-03-17",
+    "race": "Philly Phlyer - Temple University Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 7,
+    "category": "Women Collegiate A",
+    "finish": "7 of 11"
+  },
+  {
+    "date": "Mar 17 2019",
+    "date_iso": "2019-03-17",
+    "race": "Philly Phlyer - Temple University Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 10,
+    "category": "Women Collegiate A",
+    "finish": "10 of 11"
+  },
+  {
+    "date": "Mar 17 2019",
+    "date_iso": "2019-03-17",
+    "race": "Philly Phlyer - Temple University Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jeremy Stroming",
+    "place": 4,
+    "category": "Men Collegiate D Race 2",
+    "finish": "4 of 28"
+  },
+  {
+    "date": "Mar 17 2019",
+    "date_iso": "2019-03-17",
+    "race": "Philly Phlyer - Temple University Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Nicolas Amato",
+    "place": 14,
+    "category": "Men Collegiate D Race 2",
+    "finish": "14 of 28"
+  },
+  {
+    "date": "Mar 17 2019",
+    "date_iso": "2019-03-17",
+    "race": "Philly Phlyer - Temple University Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 7,
+    "category": "Men Collegiate C",
+    "finish": "7 of 26"
+  },
+  {
+    "date": "Mar 17 2019",
+    "date_iso": "2019-03-17",
+    "race": "Philly Phlyer - Temple University Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 8,
+    "category": "Men Collegiate C",
+    "finish": "8 of 26"
+  },
+  {
+    "date": "Mar 17 2019",
+    "date_iso": "2019-03-17",
+    "race": "Philly Phlyer - Temple University Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 10,
+    "category": "Men Collegiate B",
+    "finish": "10 of 16"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Joanna Millstein",
+    "place": 1,
+    "category": "Women C Collegiate",
+    "finish": "1 of 7"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Sarah Weiss",
+    "place": 3,
+    "category": "Women C Collegiate",
+    "finish": "3 of 7"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 2,
+    "category": "Women A Collegiate",
+    "finish": "2 of 12"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 7,
+    "category": "Women A Collegiate",
+    "finish": "7 of 12"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Guillaume Leclerc",
+    "place": 8,
+    "category": "Men D Collegiate",
+    "finish": "8 of 78"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jeremy Stroming",
+    "place": 9,
+    "category": "Men D Collegiate",
+    "finish": "9 of 78"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Nicolas Amato",
+    "place": 39,
+    "category": "Men D Collegiate",
+    "finish": "39 of 78"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 2,
+    "category": "Men C Collegiate",
+    "finish": "2 of 30"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 16,
+    "category": "Men C Collegiate",
+    "finish": "16 of 30"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Schuykill Scramble",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 2,
+    "category": "Men B Collegiate",
+    "finish": "2 of 22"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Women Collegiate A",
+    "finish": "1 of 4"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Men Collegiate D",
+    "finish": "1 of 10"
+  },
+  {
+    "date": "Mar 16 2019",
+    "date_iso": "2019-03-16",
+    "race": "Philly Phlyer - Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Men Collegiate B",
+    "finish": "1 of 3"
   },
   {
     "date": "Dec 8 2018",
@@ -13958,6 +15228,1116 @@
     "place": 22,
     "category": "Men 4",
     "finish": "22 of 45"
+  },
+  {
+    "date": "Aug 4 2018",
+    "date_iso": "2018-08-04",
+    "race": "Concord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 15,
+    "category": "Men Cat 5",
+    "finish": "15 of 27"
+  },
+  {
+    "date": "Jun 24 2018",
+    "date_iso": "2018-06-24",
+    "race": "The Greenfield Criterium presented by Schon DSGN",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 38,
+    "category": "Men Cat 4/5",
+    "finish": "38 of 75"
+  },
+  {
+    "date": "Jun 10 2018",
+    "date_iso": "2018-06-10",
+    "race": "Purgatory Road Race hosts the Massachusetts State Road Race Championships",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 1,
+    "category": "WoMen Cat 3",
+    "finish": "1 of 6"
+  },
+  {
+    "date": "Jun 10 2018",
+    "date_iso": "2018-06-10",
+    "race": "Purgatory Road Race hosts the Massachusetts State Road Race Championships",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Daniel Grier",
+    "place": 25,
+    "category": "Men Cat 5",
+    "finish": "25 of 67"
+  },
+  {
+    "date": "Jun 10 2018",
+    "date_iso": "2018-06-10",
+    "race": "Purgatory Road Race hosts the Massachusetts State Road Race Championships",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Biswaroop Mukherjee",
+    "place": 124,
+    "category": "Men Cat 5",
+    "finish": "124 of 67"
+  },
+  {
+    "date": "Jun 9 2018",
+    "date_iso": "2018-06-09",
+    "race": "ShopRite Nutmeg State Games Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 2,
+    "category": "Women 3",
+    "finish": "2 of 12"
+  },
+  {
+    "date": "May 28 2018",
+    "date_iso": "2018-05-28",
+    "race": "Killington Stage Race - GC",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 16,
+    "category": "Women Cat 3/4/5",
+    "finish": "16 of 29"
+  },
+  {
+    "date": "May 28 2018",
+    "date_iso": "2018-05-28",
+    "race": "Killington Stage Race - Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 10,
+    "category": "Women Cat 3/4/5",
+    "finish": "10 of 25"
+  },
+  {
+    "date": "May 27 2018",
+    "date_iso": "2018-05-27",
+    "race": "Killington Stage Race - Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 17,
+    "category": "Women Cat 3/4/5",
+    "finish": "17 of 29"
+  },
+  {
+    "date": "May 26 2018",
+    "date_iso": "2018-05-26",
+    "race": "Killington Stage Race - Circuit Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 5,
+    "category": "Women Cat 3/4/5",
+    "finish": "5 of 29"
+  },
+  {
+    "date": "May 12 2018",
+    "date_iso": "2018-05-12",
+    "race": "Ken Harrod Memorial Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Cosmo Grant",
+    "place": 8,
+    "category": "Men 5",
+    "finish": "8 of 28"
+  },
+  {
+    "date": "May 5 2018",
+    "date_iso": "2018-05-05",
+    "race": "Myles Standish State Forest Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Cosmo Grant",
+    "place": 41,
+    "category": "Men Cat 5",
+    "finish": "41 of 57"
+  },
+  {
+    "date": "Apr 28 2018",
+    "date_iso": "2018-04-28",
+    "race": "Quabbin Reservoir Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 26,
+    "category": "MEN CAT 3",
+    "finish": "26 of 64"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Lucy Archer",
+    "place": 5,
+    "category": "Women Collegiate B",
+    "finish": "5 of 5"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emma Edwards",
+    "place": 2,
+    "category": "Women Collegiate A",
+    "finish": "2 of 10"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 6,
+    "category": "Men Collegiate B",
+    "finish": "6 of 24"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 7,
+    "category": "Men Collegiate B",
+    "finish": "7 of 24"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 1,
+    "category": "Men Collegiate C",
+    "finish": "1 of 34"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Daniel Grier",
+    "place": 11,
+    "category": "Men Collegiate C",
+    "finish": "11 of 34"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 2,
+    "category": "Men Collegiate D",
+    "finish": "2 of 49"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tobias Ehrenberger",
+    "place": 10,
+    "category": "Men Collegiate D",
+    "finish": "10 of 49"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Ziheng Wang",
+    "place": 29,
+    "category": "Men Collegiate D",
+    "finish": "29 of 49"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Biswaroop Mukherjee",
+    "place": 30,
+    "category": "Men Collegiate D",
+    "finish": "30 of 49"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Andrew Xia",
+    "place": 32,
+    "category": "Men Collegiate D",
+    "finish": "32 of 49"
+  },
+  {
+    "date": "Apr 22 2018",
+    "date_iso": "2018-04-22",
+    "race": "ECCC Week 6 - ECCC Championships Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Chun-ting Liu",
+    "place": 39,
+    "category": "Men Collegiate D",
+    "finish": "39 of 49"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emma Edwards",
+    "place": 2,
+    "category": "Women Collegiate A",
+    "finish": "2 of 11"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 1,
+    "category": "Men Collegiate D",
+    "finish": "1 of 67"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Chun-ting Liu",
+    "place": 5,
+    "category": "Men Collegiate D",
+    "finish": "5 of 67"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tobias Ehrenberger",
+    "place": 12,
+    "category": "Men Collegiate D",
+    "finish": "12 of 67"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Biswaroop Mukherjee",
+    "place": 23,
+    "category": "Men Collegiate D",
+    "finish": "23 of 67"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Ziheng Wang",
+    "place": 33,
+    "category": "Men Collegiate D",
+    "finish": "33 of 67"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 1,
+    "category": "Men Collegiate C",
+    "finish": "1 of 42"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Daniel Grier",
+    "place": 28,
+    "category": "Men Collegiate C",
+    "finish": "28 of 42"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 1,
+    "category": "Men Collegiate B",
+    "finish": "1 of 28"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 3,
+    "category": "Men Collegiate B",
+    "finish": "3 of 28"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 3,
+    "category": "Women Collegiate A",
+    "finish": "3 of 3"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Men Collegiate D",
+    "finish": "1 of 10"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Men Collegiate C",
+    "finish": "1 of 7"
+  },
+  {
+    "date": "Apr 21 2018",
+    "date_iso": "2018-04-21",
+    "race": "ECCC Week 6 - ECCC Championship Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Men Collegiate B",
+    "finish": "1 of 7"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 3,
+    "category": "Women Collegiate B",
+    "finish": "3 of 4"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emma Edwards",
+    "place": 2,
+    "category": "Women Collegiate A",
+    "finish": "2 of 9"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 3,
+    "category": "Women Collegiate A",
+    "finish": "3 of 9"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 1,
+    "category": "Men Collegiate B",
+    "finish": "1 of 20"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dustin Weigl",
+    "place": 2,
+    "category": "Men Collegiate B",
+    "finish": "2 of 20"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 10,
+    "category": "Men Collegiate B",
+    "finish": "10 of 20"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Renee Swischuk",
+    "place": 4,
+    "category": "Women Collegiate D",
+    "finish": "4 of 13"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Sarah Weiss",
+    "place": 7,
+    "category": "Women Collegiate C",
+    "finish": "7 of 8"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 1,
+    "category": "Men Collegiate C",
+    "finish": "1 of 34"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Daniel Grier",
+    "place": 18,
+    "category": "Men Collegiate C",
+    "finish": "18 of 34"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 2,
+    "category": "Men Collegiate D",
+    "finish": "2 of 39"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 5,
+    "category": "Men Collegiate D",
+    "finish": "5 of 39"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Chun-ting Liu",
+    "place": 15,
+    "category": "Men Collegiate D",
+    "finish": "15 of 39"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Cosmo Grant",
+    "place": 17,
+    "category": "Men Collegiate D",
+    "finish": "17 of 39"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Renee Swischuk",
+    "place": 1,
+    "category": "Women Collegiate D",
+    "finish": "1 of 8"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Sarah Weiss",
+    "place": 1,
+    "category": "Women Collegiate C",
+    "finish": "1 of 6"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 3,
+    "category": "Women Collegiate B",
+    "finish": "3 of 4"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emma Edwards",
+    "place": 1,
+    "category": "Women Collegiate A",
+    "finish": "1 of 6"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 3,
+    "category": "Women Collegiate A",
+    "finish": "3 of 6"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 1,
+    "category": "Men Collegiate D",
+    "finish": "1 of 38"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Chun-ting Liu",
+    "place": 4,
+    "category": "Men Collegiate D",
+    "finish": "4 of 38"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Cosmo Grant",
+    "place": 7,
+    "category": "Men Collegiate D",
+    "finish": "7 of 38"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 9,
+    "category": "Men Collegiate D",
+    "finish": "9 of 38"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 2,
+    "category": "Men Collegiate C",
+    "finish": "2 of 24"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Daniel Grier",
+    "place": 9,
+    "category": "Men Collegiate C",
+    "finish": "9 of 24"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dustin Weigl",
+    "place": 2,
+    "category": "Men Collegiate B",
+    "finish": "2 of 14"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 3,
+    "category": "Men Collegiate B",
+    "finish": "3 of 14"
+  },
+  {
+    "date": "Apr 14 2018",
+    "date_iso": "2018-04-14",
+    "race": "ECCC Week 5 - L'Enfer Du Nord Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 5,
+    "category": "Men Collegiate B",
+    "finish": "5 of 14"
+  },
+  {
+    "date": "Apr 8 2018",
+    "date_iso": "2018-04-08",
+    "race": "2018 Pete Rotella -Mystic Velo Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 28,
+    "category": "MEN CAT 3/4",
+    "finish": "28 of 45"
+  },
+  {
+    "date": "Apr 8 2018",
+    "date_iso": "2018-04-08",
+    "race": "2018 Pete Rotella -Mystic Velo Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 1,
+    "category": "Women P/1/2/3",
+    "finish": "1 of 9"
+  },
+  {
+    "date": "Apr 6 2018",
+    "date_iso": "2018-04-06",
+    "race": "Brumble Bikes Kermesse",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 26,
+    "category": "Category 4 Men",
+    "finish": "26 of 32"
+  },
+  {
+    "date": "Apr 6 2018",
+    "date_iso": "2018-04-06",
+    "race": "Brumble Bikes Kermesse",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 3,
+    "category": "Category 4/5 Women",
+    "finish": "3 of 14"
+  },
+  {
+    "date": "Apr 1 2018",
+    "date_iso": "2018-04-01",
+    "race": "ECCC Week 3 - NYC Metro Showdown Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 3,
+    "category": "Women Collegiate A",
+    "finish": "3 of 10"
+  },
+  {
+    "date": "Apr 1 2018",
+    "date_iso": "2018-04-01",
+    "race": "ECCC Week 3 - NYC Metro Showdown Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Wade Wang",
+    "place": 15,
+    "category": "Men Collegiate C",
+    "finish": "15 of 37"
+  },
+  {
+    "date": "Mar 31 2018",
+    "date_iso": "2018-03-31",
+    "race": "ECCC Week 3 - NYC Metro Showdown Circuit Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 3,
+    "category": "Women Collegiate A",
+    "finish": "3 of 10"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emma Edwards",
+    "place": 2,
+    "category": "Women Collegiate A",
+    "finish": "2 of 11"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 5,
+    "category": "Women Collegiate A",
+    "finish": "5 of 11"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dustin Weigl",
+    "place": 2,
+    "category": "Men Collegiate B",
+    "finish": "2 of 28"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Berk Ozturk",
+    "place": 8,
+    "category": "Men Collegiate B",
+    "finish": "8 of 28"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 17,
+    "category": "Men Collegiate B",
+    "finish": "17 of 28"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Madeleine Schroeder",
+    "place": 8,
+    "category": "Women Collegiate D",
+    "finish": "8 of 12"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 6,
+    "category": "Women Collegiate C",
+    "finish": "6 of 8"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Sarah Weiss",
+    "place": 8,
+    "category": "Women Collegiate C",
+    "finish": "8 of 8"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 9,
+    "category": "Men Collegiate C",
+    "finish": "9 of 37"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 2,
+    "category": "Men Collegiate D",
+    "finish": "2 of 53"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jakobus Jooste",
+    "place": 3,
+    "category": "Men Collegiate D",
+    "finish": "3 of 53"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 5,
+    "category": "Men Collegiate D",
+    "finish": "5 of 53"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Felix Koenig",
+    "place": 10,
+    "category": "Men Collegiate D",
+    "finish": "10 of 53"
+  },
+  {
+    "date": "Mar 25 2018",
+    "date_iso": "2018-03-25",
+    "race": "ECCC Week 2 - Mansfield Madness Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tobias Ehrenberger",
+    "place": 24,
+    "category": "Men Collegiate D",
+    "finish": "24 of 53"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emma Edwards",
+    "place": 1,
+    "category": "Women Collegiate A",
+    "finish": "1 of 13"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 6,
+    "category": "Women Collegiate A",
+    "finish": "6 of 13"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Patrick White",
+    "place": 11,
+    "category": "Men Collegiate B",
+    "finish": "11 of 32"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dustin Weigl",
+    "place": 18,
+    "category": "Men Collegiate B",
+    "finish": "18 of 32"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Madeleine Schroeder",
+    "place": 8,
+    "category": "Women Collegiate D",
+    "finish": "8 of 15"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 4,
+    "category": "Women Collegiate C",
+    "finish": "4 of 11"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Sarah Weiss",
+    "place": 9,
+    "category": "Women Collegiate C",
+    "finish": "9 of 11"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Miles Couchman",
+    "place": 2,
+    "category": "Men Collegiate D",
+    "finish": "2 of 60"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Felix Koenig",
+    "place": 6,
+    "category": "Men Collegiate D",
+    "finish": "6 of 60"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tobias Ehrenberger",
+    "place": 12,
+    "category": "Men Collegiate D",
+    "finish": "12 of 60"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Jakobus Jooste",
+    "place": 13,
+    "category": "Men Collegiate D",
+    "finish": "13 of 60"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Dmitro Martynowych",
+    "place": 35,
+    "category": "Men Collegiate D",
+    "finish": "35 of 60"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Road Race",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Liam Fenlon",
+    "place": 6,
+    "category": "Men Collegiate C",
+    "finish": "6 of 38"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Women Collegiate A",
+    "finish": "1 of 4"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Men Collegiate D",
+    "finish": "1 of 10"
+  },
+  {
+    "date": "Mar 24 2018",
+    "date_iso": "2018-03-24",
+    "race": "ECCC Week 2 - Mansfield Madness Team Time Trial",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Unknown Rider",
+    "place": 1,
+    "category": "Men Collegiate B",
+    "finish": "1 of 7"
+  },
+  {
+    "date": "Mar 18 2018",
+    "date_iso": "2018-03-18",
+    "race": "ECCC Week 1 - Philly Phlyer Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Amy Ousterhout",
+    "place": 2,
+    "category": "Women Collegiate C",
+    "finish": "2 of 6"
+  },
+  {
+    "date": "Mar 18 2018",
+    "date_iso": "2018-03-18",
+    "race": "ECCC Week 1 - Philly Phlyer Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Tori Wuthrich",
+    "place": 3,
+    "category": "Women Collegiate A",
+    "finish": "3 of 10"
+  },
+  {
+    "date": "Mar 18 2018",
+    "date_iso": "2018-03-18",
+    "race": "ECCC Week 1 - Philly Phlyer Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Emma Edwards",
+    "place": 4,
+    "category": "Women Collegiate A",
+    "finish": "4 of 10"
+  },
+  {
+    "date": "Mar 18 2018",
+    "date_iso": "2018-03-18",
+    "race": "ECCC Week 1 - Philly Phlyer Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Chun-ting Liu",
+    "place": 1,
+    "category": "Men Collegiate E",
+    "finish": "1 of 24"
+  },
+  {
+    "date": "Mar 18 2018",
+    "date_iso": "2018-03-18",
+    "race": "ECCC Week 1 - Philly Phlyer Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Biswaroop Mukherjee",
+    "place": 2,
+    "category": "Men Collegiate E",
+    "finish": "2 of 24"
+  },
+  {
+    "date": "Mar 18 2018",
+    "date_iso": "2018-03-18",
+    "race": "ECCC Week 1 - Philly Phlyer Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Shikhar Kumar",
+    "place": 20,
+    "category": "Men Collegiate E",
+    "finish": "20 of 24"
+  },
+  {
+    "date": "Mar 18 2018",
+    "date_iso": "2018-03-18",
+    "race": "ECCC Week 1 - Philly Phlyer Criterium",
+    "race_url": "https://results.bikereg.com/team/40588",
+    "rider": "Cosmo Grant",
+    "place": 20,
+    "category": "Men Collegiate D1",
+    "finish": "20 of 37"
   },
   {
     "date": "Dec 16 2017",
