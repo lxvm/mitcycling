@@ -81,5 +81,5 @@ summaryLength = 50
 
 [[menus.cta]]
   name = "Donate"
-  url = "https://giving.mit.edu/form/?fundId=2720098#/"
+  url = "/giving/"
   weight = 2
